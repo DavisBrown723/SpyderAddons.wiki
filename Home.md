@@ -7,19 +7,18 @@ A collection of modules to aid mission makers in adding depth to their missions.
 </p>
 
 #Features
-Civilian Interaction
+[Civilian Interaction](https://github.com/SpyderBlack723/SpyderAddons/wiki/Civilian-Interaction)
 
-Loadout Organizer
+[Loadout Organizer](https://github.com/SpyderBlack723/SpyderAddons/wiki/Loadout-Organizer)
 
-Recruitment
+[Recruitment](https://github.com/SpyderBlack723/SpyderAddons/wiki/Recruitment)
 
-Vehicle Spawner
+[Vehicle Spawner](https://github.com/SpyderBlack723/SpyderAddons/wiki/Vehicle-Spawner)
 
-Ambiance
+[Ambiance](https://github.com/SpyderBlack723/SpyderAddons/wiki/Ambiance)
 
-Insurgency (WIP)
+[Insurgency (WIP)](https://github.com/SpyderBlack723/SpyderAddons/wiki/Insurgency-(WIP))
 
-Detection
+[Detection](https://github.com/SpyderBlack723/SpyderAddons/wiki/Detection)
 
-
-Script form of SpyderAddons
+[Script Form](https://github.com/SpyderBlack723/SpyderAddons/wiki/Script-Form)
