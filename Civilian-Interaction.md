@@ -12,7 +12,7 @@ The civilian interaction module allows players to dig into the ALiVE civilian sy
 Using this menu, players can
  - order civilians to stop, get down, and go away.
  - Search civilians and confiscate any unwanted gear from them. 
- - The meat of the menu is the conversational aspect. There is a list of questions of which the player is able to select in order to “ask” the civilian. Upon selecting a question, one of two things will happen. The list of questions will either be replaced with a list of follow up questions alongside a short response from the civilian, or the civilian’s response will be displayed in the response box.
+ - Interrogate civilians using an immersive set of questions. Upon selecting a question, upon selecting a question, the civilian will fire back a response to your question. Civilians' attitudes are broadcast across the network and are synced for every player in MP. Civilians will also respond to things such as players repeatedly asking them questions, and even repeated asking of the same question.
 
 Optional Parameters:
  - Enable: If no, disables the module from activating
