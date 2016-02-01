@@ -6,6 +6,8 @@
     Loadout Manager
 </p>
 
+***
+
 The loadout manager module adds an action to synced objects that will allow players to access a menu in which they can save/load loadouts in order for easy use and organization in missions. Other features of the menu include creating folders to store loadouts, allowing players to transfer loadouts and folders to AI and other players in the game, automatically load a selected loadout upon respawn, and access the BIS Virtual Arsenal.
 
 Optional Parameters:
