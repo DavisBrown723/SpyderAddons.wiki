@@ -9,7 +9,7 @@ A collection of modules to aid mission makers in adding depth to their missions.
 #Features
 [Civilian Interaction](https://github.com/SpyderBlack723/SpyderAddons/wiki/Civilian-Interaction)
 
-[Loadout Organizer](https://github.com/SpyderBlack723/SpyderAddons/wiki/Loadout-Organizer)
+[Loadout Manager](https://github.com/SpyderBlack723/SpyderAddons/wiki/Loadout-Manager)
 
 [Recruitment](https://github.com/SpyderBlack723/SpyderAddons/wiki/Recruitment)
 
