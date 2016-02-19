@@ -24,4 +24,5 @@ Usage:
 The action to access the loadout menu will be added to the scrollwheel action menu
 
 Requirements: CBA
+
 Placeable in Zeus: Not yet
