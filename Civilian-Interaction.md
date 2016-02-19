@@ -10,6 +10,8 @@
 
 <p align="center">
     Module is currently in the process of being rewritten
+
+    Features subject to change
 </p>
 
 The civilian interaction module allows players to dig into the ALiVE civilian system using an an in-depth conversational system that allows players to interrogate civilians in order to extract information from them. When the module is placed, an action will be added to all civilians that allows players to open the interaction menu. 
