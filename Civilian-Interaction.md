@@ -10,7 +10,9 @@
 
 <p align="center">
     Module is currently in the process of being rewritten
+</p>
 
+<p align="center">
     Features subject to change
 </p>
 
