@@ -28,4 +28,5 @@ Usage:
 The action to access the recruitment menu will be added to the scrollwheel action menu
 
 Requirements: CBA
+
 Placeable in Zeus: Not yet
